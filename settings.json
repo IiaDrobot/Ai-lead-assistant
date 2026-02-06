@@ -1,0 +1,32 @@
+{
+  "services": {
+    "website": [
+      "website",
+      "site",
+      "landing",
+      "landing page"
+    ],
+    "ads": [
+      "ads",
+      "advertising",
+      "google ads",
+      "meta ads",
+      "facebook ads"
+    ],
+    "smm": [
+      "smm",
+      "social media",
+      "instagram",
+      "content"
+    ],
+    "seo": [
+      "seo",
+      "search optimization"
+    ],
+    "consulting": [
+      "consultation",
+      "audit",
+      "consulting"
+    ]
+  }
+}
